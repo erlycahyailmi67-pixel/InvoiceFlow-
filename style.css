@@ -1,0 +1,29 @@
+:root{color-scheme:dark;--bg:#0c0a24;--panel:#17143a;--line:#322d6b;--text:#eeecff;--dim:#a6a1d6;--cyan:#4de3ff;--violet:#8b6cff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 80% -10%,#2b1d6e,var(--bg) 55%) fixed var(--bg);color:var(--text);font:16px/1.5 Sora,system-ui,sans-serif}
+main,nav{max-width:860px;margin:auto;padding:16px}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+nav b{margin-right:auto;font-size:1.2rem}
+a{color:var(--cyan)}
+h1{font-size:1.6rem}
+.btn,button{display:inline-block;min-height:44px;padding:9px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit;text-decoration:none;cursor:pointer}
+.primary{background:linear-gradient(100deg,var(--violet),var(--cyan));color:#08061a;border:0;font-weight:700}
+button:disabled{opacity:.55;cursor:wait}
+input,select,textarea{width:100%;min-height:44px;padding:9px;border:1px solid var(--line);border-radius:10px;background:#0f0d2c;color:var(--text);font:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+label{display:block;color:var(--dim);font-size:.85rem;margin-bottom:10px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.grid .panel{margin:0}
+.big{font-size:1.4rem;font-weight:700}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.badge{padding:2px 10px;border-radius:99px;font-size:.8rem;font-weight:700;color:#08061a;background:#ffd166}
+.Paid{background:#5ef2a8}.Overdue{background:#ff7b9c}
+.slip{background:#fbfaff;color:#17143a;border-radius:4px;padding:22px;border-top:6px solid var(--violet);overflow-wrap:anywhere}
+.slip table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.9rem}
+.slip td,.slip th{border-bottom:1px dashed #b9b5da;padding:8px 2px;text-align:right}
+.slip td:first-child,.slip th:first-child{text-align:left}
+#toast{position:fixed;bottom:16px;left:16px;right:16px;max-width:500px;margin:auto}
+#toast:not(:empty){background:#fff;color:#17143a;padding:12px;border-radius:10px}
+@media print{body{background:#fff}nav,.actions,#toast,.noprint{display:none!important}.slip{border:0;padding:0}}
